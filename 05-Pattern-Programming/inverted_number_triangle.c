@@ -1,0 +1,22 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    // Outer loop controls rows
+    for (i = 5; i >= 1; i--)
+    {
+        // Inner loop prints numbers
+        for (j = 1; j <= i; j++)
+        {
+            printf("%d ", j);
+        }
+
+        // Move to the next row
+        printf("\n");
+    }
+
+    return 0;
+}
