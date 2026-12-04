@@ -2,20 +2,20 @@
 
 int main()
 {
-    int a = 10, b = 5;
-    float x = 5.5;
-    char ch = 'A';
-    double d = 12.456;
+    int a, b, c, max;
 
-    printf("Size of int = %zu bytes\n", sizeof(a));
-    printf("Size of float = %zu bytes\n", sizeof(x));
-    printf("Size of char = %zu bytes\n", sizeof(ch));
-    printf("Size of double = %zu bytes\n", sizeof(d));
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
 
-    printf("\nAddition = %d", a + b);
-    printf("\nSubtraction = %d", a - b);
-    printf("\nMultiplication = %d", a * b);
-    printf("\nDivision = %d", a / b);
+    max = (a > b) ? ((a > c) ? a : c)
+                  : ((b > c) ? b : c);
+
+    printf("Maximum = %d\n", max);
+
+    int x = 10;
+    float y = (float)x / 3;
+
+    printf("Type casting result = %.2f", y);
 
     return 0;
 }
