@@ -1,7 +1,8 @@
-Lab45-46 – Structured Programming Concepts
+Aim:
+Find all duplicate elements in a given array of integers.
 
-Practical:
-Given an array of integers, find all duplicate elements.
+Concept:
+Array traversal, element comparison, and identification of repeated values.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program identifies and displays duplicate elements in the given integer array.

@@ -1,7 +1,8 @@
-Lab17-18 – Structured Programming Concepts
+Aim:
+Evaluate the four arithmetic expressions specified in the course handout.
 
-Practical:
-Write a program to evaluate the four expressions provided in the course handout.
+Concept:
+Arithmetic expressions, operator precedence, associativity, and evaluation of expressions in C.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The expressions are evaluated by applying C's expression-evaluation rules.

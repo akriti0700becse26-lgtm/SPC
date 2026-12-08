@@ -1,7 +1,8 @@
-Lab59-60 – Structured Programming Concepts
+Aim:
+Write a menu-driven program demonstrating the string functions strlen, strcat, strcpy, strcmp, and strrev.
 
-Practical:
-Write a menu-driven program demonstrating the built-in string functions strlen, strcat, strcpy, strcmp, and strrev.
+Concept:
+Character arrays, string input/output, menu-driven selection, and commonly used string functions.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program demonstrates the specified string operations through a menu-driven interface.

@@ -1,7 +1,8 @@
-Lab51-52 – Structured Programming Concepts
+Aim:
+Create a structure for student details, store multiple students in an array, and display their information.
 
-Practical:
-Define a structure for student details, store multiple students in an array, and display their information.
+Concept:
+Structures, user-defined data types, structure members, and arrays of structures.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program stores and displays the details of multiple students using structures.

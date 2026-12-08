@@ -1,7 +1,8 @@
-Lab27-28 – Structured Programming Concepts
-
-Practical:
+Aim:
 Generate the Fibonacci series.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Concept:
+Iteration and updating terms to generate successive Fibonacci numbers.
+
+Conclusion:
+The program generates and displays the Fibonacci series.

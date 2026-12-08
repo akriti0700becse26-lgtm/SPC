@@ -1,7 +1,8 @@
-Lab57-58 – Structured Programming Concepts
+Aim:
+Store information for five employees using an array of structures and an array within a structure.
 
-Practical:
-Store information of five employees using both an array of structures and an array within a structure.
+Concept:
+Structures, arrays of structures, and arrays as structure members.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program demonstrates storing employee information using both required structure-and-array approaches.

@@ -1,7 +1,8 @@
-Lab33-34 – Structured Programming Concepts
+Aim:
+Print the number pattern shown in the course handout, in which rows contain successive multiples.
 
-Practical:
-Write a C program to print the number pattern shown in the course handout.
+Concept:
+Nested loops, numeric sequences, and formatted pattern printing.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program reproduces the specified number pattern using iterative statements.

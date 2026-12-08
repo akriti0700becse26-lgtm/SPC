@@ -1,7 +1,8 @@
-Lab47-48 – Structured Programming Concepts
-
-Practical:
+Aim:
 Multiply two matrices using multi-dimensional arrays.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Concept:
+Two-dimensional arrays, nested loops, matrix dimensions, and matrix multiplication.
+
+Conclusion:
+The program multiplies two compatible matrices and displays the product matrix.

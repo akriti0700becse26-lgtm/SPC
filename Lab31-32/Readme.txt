@@ -1,7 +1,8 @@
-Lab31-32 – Structured Programming Concepts
+Aim:
+Print the two star patterns shown in the course handout.
 
-Practical:
-Write C programs to print the two star patterns shown in the course handout.
+Concept:
+Nested loops, row and column control, and pattern printing.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The programs use nested iteration to reproduce the specified star patterns.

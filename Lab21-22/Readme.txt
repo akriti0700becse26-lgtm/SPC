@@ -1,7 +1,8 @@
-Lab21-22 – Structured Programming Concepts
+Aim:
+Use a while loop to print the sum of the first N natural numbers.
 
-Practical:
-Use a while loop to print the sum of the first natural numbers.
+Concept:
+while loop, loop condition, iteration, accumulator variable, and summation.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program repeatedly adds natural numbers and displays their sum.

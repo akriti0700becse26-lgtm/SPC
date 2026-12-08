@@ -1,7 +1,8 @@
-Lab1-2 – Structured Programming Concepts
+Aim:
+Install and configure a C compiler/IDE, then compile and run the first Hello, World! program.
 
-Practical:
-Install a C compiler (GCC/Code::Blocks), set up an IDE, compile and run the first “Hello, World!” program, and understand program structure, preprocessors, and compilation flow.
+Concept:
+C programming environment, source-code structure, preprocessors, compilation, and program execution.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The compiler is set up and a basic C program is successfully compiled and executed.

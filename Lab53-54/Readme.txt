@@ -1,7 +1,8 @@
-Lab53-54 – Structured Programming Concepts
+Aim:
+Add two distances expressed in feet and inches using structures.
 
-Practical:
-Add two distances in feet and inches using the concept of structures.
+Concept:
+Structures, grouped data members, and arithmetic with feet-and-inches values.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program adds two distances represented using structure variables.

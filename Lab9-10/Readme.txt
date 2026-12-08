@@ -1,7 +1,8 @@
-Lab9-10 – Structured Programming Concepts
+Aim:
+Declare variables of int, float, char, and constants, print them, and experiment with naming conventions and scope.
 
-Practical:
-Declare variables of different types (int, float, char) and constants. Assign values, print them, and experiment with naming conventions and scope.
+Concept:
+C data types, variables, constants, identifiers, naming conventions, and variable scope.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program demonstrates declarations, initialization, and the use of variables and constants.

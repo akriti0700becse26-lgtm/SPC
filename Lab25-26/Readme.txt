@@ -1,7 +1,8 @@
-Lab25-26 – Structured Programming Concepts
+Aim:
+Count the digits of a number and print the number in reverse.
 
-Practical:
-Count the digits in a number and then print the reverse of the number.
+Concept:
+Loop-based digit extraction using division and remainder operations, and integer counting/reversal.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program counts the digits and displays the number with its digits reversed.

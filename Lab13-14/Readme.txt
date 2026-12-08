@@ -1,7 +1,8 @@
-Lab13-14 – Structured Programming Concepts
+Aim:
+Implement arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations, and display their results.
 
-Practical:
-Implement arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations; display the results clearly.
+Concept:
+C operators and expression evaluation, including arithmetic, relational, logical, assignment, unary, and bitwise operators.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program demonstrates the listed operators and displays the results of their evaluation.

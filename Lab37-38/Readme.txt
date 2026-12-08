@@ -1,7 +1,8 @@
-Lab37-38 – Structured Programming Concepts
+Aim:
+Display prime numbers between two intervals using a function.
 
-Practical:
-Display prime numbers between given intervals using a function.
+Concept:
+User-defined functions, function calls, interval processing, and prime-number checking.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program uses a function to identify and display prime numbers within the given interval.

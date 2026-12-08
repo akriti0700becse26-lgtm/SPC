@@ -1,7 +1,8 @@
-Lab55-56 – Structured Programming Concepts
-
-Practical:
+Aim:
 Add two complex numbers using structures in C.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Concept:
+Structures for representing complex numbers and arithmetic on their real and imaginary parts.
+
+Conclusion:
+The program adds two complex numbers using structure variables.

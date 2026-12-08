@@ -1,7 +1,8 @@
-Lab49-50 – Structured Programming Concepts
+Aim:
+Find the transpose of a matrix using the array concept.
 
-Practical:
-Use an array to find the transpose of a matrix.
+Concept:
+Two-dimensional arrays, row-column indexing, and matrix transposition.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program forms and displays the transpose of the given matrix.

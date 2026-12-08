@@ -1,7 +1,8 @@
-Lab41-42 – Structured Programming Concepts
-
-Practical:
+Aim:
 Experiment with auto, static, register, and extern variables.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Concept:
+C storage classes, variable lifetime, scope, and storage-class behaviour.
+
+Conclusion:
+The program demonstrates the differences among the specified storage classes.

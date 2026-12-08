@@ -1,7 +1,8 @@
-Lab5-6 – Structured Programming Concepts
+Aim:
+Write a program using macros and preprocessor directives, define constants with #define, include stdio.h, and observe comments.
 
-Practical:
-Write a C program using macros and preprocessor directives. Use #define to create constants, include stdio.h, and demonstrate comments.
+Concept:
+Preprocessor directives, macro definitions, symbolic constants, header files, and comments.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The program demonstrates how preprocessor directives and macros are used before compilation.

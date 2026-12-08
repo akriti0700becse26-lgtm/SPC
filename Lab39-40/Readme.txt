@@ -1,7 +1,8 @@
-Lab39-40 – Structured Programming Concepts
+Aim:
+Write user-defined functions to calculate factorial, check a prime number, and swap two numbers.
 
-Practical:
-Write user-defined functions to calculate factorial, check whether a number is prime, and swap two numbers.
+Concept:
+Function definition and calling, parameters, return values, and passing values to functions.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+The programs demonstrate how functions can perform reusable calculations and operations.

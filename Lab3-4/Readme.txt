@@ -1,7 +1,8 @@
-Lab3-4 – Structured Programming Concepts
+Aim:
+Write a simple C program to print “Hello, C!” using comments and basic main() syntax.
 
-Practical:
-Write a simple C program to print “Hello, C!” on the screen. Include comments and experiment with the main() function and basic syntax.
+Concept:
+The main() function, statements, comments, and the basic structure of a C program.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+A simple C program is created, compiled, and run using the required program structure.

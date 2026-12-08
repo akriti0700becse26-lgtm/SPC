@@ -1,7 +1,8 @@
-Lab7-8 – Structured Programming Concepts
+Aim:
+Accept the user's name, age, and marks in three subjects, then print the details in a formatted way.
 
-Practical:
-Take user input for name, age, and marks in three subjects, then print the details in a formatted way.
+Concept:
+Standard input and output, variables, scanf(), printf(), and formatted output.
 
-Source files:
-See the C source file(s) in this folder. All separate parts are retained as individual files.
+Conclusion:
+User-entered details are read and displayed clearly using C input/output functions.
